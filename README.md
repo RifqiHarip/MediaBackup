@@ -3,7 +3,13 @@
 A native Android application built with **Kotlin** and **Jetpack Compose** designed for date-filtered, bi-directional media file synchronization between internal Android storage and external USB OTG storage (e.g., USB drives, M.2 SSD enclosures).
 
 ---
+## 📸 Screenshots
 
+| Main Menu | Date Selection | Time Selection |
+| :---: | :---: | :---: |
+| <img src="screenshots/Screenshot_20261119-075958_MediaBackup.png" width="200" alt="Main Menu"> | <img src="screenshots/Screenshot_20261119-080010_MediaBackup.png" width="200" alt="Date Selection"> | <img src="screenshots/Screenshot_20261119-080022_MediaBackup.png" width="200" alt="Time Selection"> |
+
+---
 ## Features
 
 * **Bi-Directional Transfer:** Copy media files from internal storage to USB OTG, or restore from USB OTG back to internal storage.
